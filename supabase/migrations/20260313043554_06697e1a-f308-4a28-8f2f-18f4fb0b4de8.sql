@@ -1,0 +1,1 @@
+ALTER TABLE public.profiles ADD COLUMN teacher_password text;
